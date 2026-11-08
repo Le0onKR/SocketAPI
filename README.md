@@ -24,7 +24,7 @@ protected function onEnable(): void
         }
     });
 
-    $handler->manage($socket);
+    SocketAPIHandler::manage($socket);
     $socket->start();
 }
 ```

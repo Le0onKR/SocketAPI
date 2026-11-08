@@ -23,8 +23,8 @@ protected function onEnable(): void
             $socket->send($id, 'pong');
         }
     });
-
-    $handler->manage($socket);
+    
+    SocketAPIHandler::manage($socket);
     $socket->start();
 }
 ```
