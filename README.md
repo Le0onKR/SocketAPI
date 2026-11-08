@@ -1,4 +1,4 @@
-_# SocketAPI
+# SocketAPI
 An event-driven TCP socket library for PocketMine-MP and standalone PHP._
 
 [한국어](README-KR.md)
